@@ -2,8 +2,8 @@ This wiki is for documentation on Chokistream and related programs with a low to
 
 Pages:
 * Chokistream
-  * Using Chokistream
+  * [Using Chokistream](Using-Chokistream)
   * Options
-  * Chokistream vs. other streaming apps
+  * [Chokistream vs. Snickerstream](Chokistream-vs.-Snickerstream)
 * HzMod
-  * HzMod support comparison
+  * [HzMod support comparison](HzMod-Support-Comparison)
