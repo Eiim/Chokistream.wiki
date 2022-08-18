@@ -3,8 +3,8 @@ Chokistream, while derived from and inspried by Snickerstream in some ways, has 
 | Chokistream | Snickerstream |
 |---|---|
 | Partial HzMod TGA support | NTR Remote Control |
-| Dual-screen HzMod (2017-05-05) support | Better performance (Generally not noticeable) |
+| Dual-screen HzMod (2017-05-05) support | Customizable controls |
 | Linux & MacOS support | Better NFC patching |
 | Flexible log output | NTR patching |
 | Streaming to file (very buggy) | Fullscreen mode |
-| Headless mode | |
+| Headless mode | Better performance (Generally not noticeable) |
