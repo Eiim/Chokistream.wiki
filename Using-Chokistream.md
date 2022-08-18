@@ -12,7 +12,7 @@ Quality is a trade-off between image quality and speed. It ranges from 0-100. If
 
 ## HzMod / CHokiMod
 
-![image](https://user-images.githubusercontent.com/24627058/185265973-e92026bf-326f-4ea7-954d-a9036a5694e4.png)
+![image](https://user-images.githubusercontent.com/24627058/185268912-6a202e91-e1b1-4900-b884-e8e7eabd15d1.png)
 
 Quality is a trade-off between image quality and speed. For versions supporting TGA, 0 quality requests TGA. (You can also use the check box). The requested screen probably doesn't do anything for any version of HzMod except potentially 2017-05-05.
 
