@@ -18,4 +18,4 @@ Quality is a trade-off between image quality and speed. For versions supporting 
 
 ## Streaming
 
-Once you're ready, hit "Connect!". After it connects to the 3DS, it should start showing the display(s). You can press `S` to take a screenshot, or up and down to adjust the quality if you're using HzMod.
+Once you're ready, hit "Connect!". After it connects to the 3DS, it should start showing the display(s). You can press `S` to take a screenshot, or up and down to adjust the quality if you're using HzMod. Press backspace to disconnect and return to the menu.
