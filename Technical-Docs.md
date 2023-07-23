@@ -25,11 +25,16 @@ D: Data ($Length bytes)
 
 ### "Set Mode" Packet Format (0x02)
 
-Data is organized like so:
 
-```
+### JPEG Packet Format (0x04)
 
-```
+* Header [8 bytes]
+  * Horizontal pixel offset [16-bit integer, LE]
+  * unused [6 bytes]
+* JPEG image data
+
+Notes:
+If the offset is greater than or equal to 400 (hex $190) this is the bottom screen. In this case, then subtract 400 from this number to find the relative offset.
 
 ## Misc.
 
