@@ -7,3 +7,4 @@ Pages:
   * [Chokistream vs. Snickerstream](Chokistream-vs.-Snickerstream)
 * HzMod
   * [HzMod support comparison](HzMod-Support-Comparison)
+  * [HzMod packet format](Technical-Docs)
