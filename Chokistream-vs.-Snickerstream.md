@@ -1,10 +1,17 @@
-Chokistream, while derived from and inspried by Snickerstream in some ways, has its own advantages and disadvantages. While we'd like to think that Chokistream is better on the whole, it will depend heavily on your specific use case. Here's a table of each app's advantages to the other:
+Chokistream, while derived from and inspired by Snickerstream in some ways, has its own advantages and disadvantages. While we think that Chokistream is better on the whole, it will depend on your specific use case. Here's a list of each app's primary advantages to the other:
 
-| Chokistream | Snickerstream |
-|---|---|
-| Partial HzMod TGA support | NTR Remote Control |
-| Dual-screen HzMod (2017-05-05) support | Customizable controls |
-| Linux & MacOS support | Better NFC patching |
-| Flexible log output | NTR patching |
-| Streaming to file (very buggy) | Fullscreen mode |
-| Headless mode | Better performance (Generally not noticeable) |
+Chokistream:
+* Also supports Linux, MacOS, and other OSs
+* HzMod TGA support
+* ChirunoMod support
+* Streaming to video or image files
+* Dual screen HzMod (2017-05-05) support
+* Flexible log output
+* Headless mode
+
+Snickerstream:
+* NTR remote control
+* NTR/NFC patching
+* Customizable controls
+* Fullscreen mode
+* Better performance
