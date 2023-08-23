@@ -46,11 +46,3 @@ Notes:
 
 Notes:
 * If the offset is greater than or equal to 400 (hex $190) this is the bottom screen. In this case, subtract 400 from this number to find the relative offset.
-
-## Misc.
-
-* Init/Disconnect packets are always expected to be length 0, but other lengths should not be an error.
-
-* Settings packets are currently always expected to be length 1, but other lengths should be accepted, with the first byte as the setting value.
-
-* Init and Settings packets are sent from the client to the mod. Image packets are sent from the mod to the client. Disconnect and Debug packets may be send by either program, although debug packets sent to the mod will likely be entirely ignored.
