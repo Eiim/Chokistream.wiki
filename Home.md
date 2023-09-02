@@ -2,7 +2,7 @@ This wiki is for documentation on Chokistream and related programs with a low to
 
 Pages:
 * Chokistream
-  * [Basic-Chokistream-usage](Basic-Chokistream-usage)
+  * [Basic Chokistream usage](Basic-Chokistream-usage)
   * Options
   * [Chokistream vs. Snickerstream](Chokistream-vs.-Snickerstream)
 * HzMod
