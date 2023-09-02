@@ -97,7 +97,7 @@
 # ChirunoMod Settings
 
 ### Quality
- * Options: Integer 0-100
+ * Options: Integer 1-100
  * Default: 70
  * Description: JPEG image quality.
 
