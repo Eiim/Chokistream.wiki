@@ -13,4 +13,5 @@ Snickerstream:
 * NTR remote control
 * Customizable controls
 * Fullscreen mode
+* NTR port patch
 * Possibly better performance
