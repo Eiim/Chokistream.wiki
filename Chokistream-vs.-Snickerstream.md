@@ -11,7 +11,6 @@ Chokistream:
 
 Snickerstream:
 * NTR remote control
-* NTR/NFC patching
 * Customizable controls
 * Fullscreen mode
-* Better performance
+* Possibly better performance
