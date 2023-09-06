@@ -1,4 +1,4 @@
-This wiki is for documentation on Chokistream and related programs with a low to medium level of documentation.
+This wiki is for documentation on Chokistream and related programs with a low-medium level of detail.
 
 Pages:
 * Chokistream
@@ -7,4 +7,6 @@ Pages:
   * [Chokistream vs. Snickerstream](Chokistream-vs.-Snickerstream)
 * HzMod
   * [HzMod support comparison](HzMod-Support-Comparison)
-  * [HzMod packet format](Technical-Docs)
+  * [HzMod packet format](HzMod-Packet-Format)
+* NTR
+  * [NTR packet format](NTR-Packet-Format)
