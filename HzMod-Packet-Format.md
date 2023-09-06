@@ -1,5 +1,3 @@
-# HzMod packet format
-
 See also: [ChirunoMod packet format](https://github.com/ChainSwordCS/ChirunoMod/wiki/Packet-Format)
 
 **In a given packet, data is ordered like so:**
@@ -13,7 +11,7 @@ L: Length (3 bytes, LE)
 D: Data ($Length bytes)
 ```
 
-## Packet Types
+# Packet Types
 ```
 0x01: Disconnect
 0x02: Set Mode
@@ -23,7 +21,7 @@ D: Data ($Length bytes)
 0xFF: Debug
 ```
 
-### "Set Mode" Packet Format (0x02)
+## "Set Mode" Packet Format (0x02)
 
 16 bytes in total.
 
@@ -37,7 +35,7 @@ Notes:
 * 'Stride' / "bytesize" is the screen height (240) multiplied by the number of bytes-per-pixel of the current color format. _(This should be redundant... But maybe not, after seeing weird resolution-based bugs with games like Mario Kart 7. -C)_
 * To mimic HorizonScreen behavior: if a given screen's color format is zeroed-out, that's a signal to leave that screen's format info unchanged. _(I don't know if this ever happens in practice. -C)_
 
-### JPEG Packet Format (0x04)
+## JPEG Packet Format (0x04)
 
 * Header [8 bytes]
   1. Horizontal pixel offset [32-bit integer]
