@@ -1,3 +1,5 @@
+You'll need Java 17 or newer installed to launch Chokistream. I recommend downloading Java from [Adoptium](https://adoptium.net/). If you're using Linux, your distro's package manager likely has packages for Java 17.
+
 When you first launch Chokistream, you'll see a screen like this:
 
 ![image](https://github.com/Eiim/Chokistream/assets/24627058/20f61a53-e626-412c-beb2-3e3f64fb1237)
