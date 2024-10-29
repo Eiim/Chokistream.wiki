@@ -1,5 +1,3 @@
-Known issues, design quirks, and miscellaneous technical details.
-
 This list is not comprehensive. This page is to provide more details that shouldn't really all be in one code comment, and/or to provide a central document for issues that must be worked around in several different places in the code.
 
 # Terminology
