@@ -28,12 +28,10 @@ _This list is incomplete._
 
 ### List of games that require a minor workaround or NFC Patch
 
-Unless otherwise noted, the minor workaround is as follows: Launch the game/application, usually it switches to WLAN upon launching, just wait for it to finish launching (past the black "Nintendo 3DS" loading screen), then press the HOME button to go to the Home Menu, wait a few seconds and the system should switch back to wifi mode.
-
 - Super Mario 3D Land
 - [todo]
 
-**The primary workaround, which should work for most games in the list unless otherwise noted, is as follows:**
+The primary workaround, which should work for most games in the above list unless otherwise noted, is as follows:
 1. Launch the game/application
 2. The application will switch to WLAN upon launching, and disconnect from wifi
 3. Wait for it to finish launching (past the black "Nintendo 3DS" loading screen)
