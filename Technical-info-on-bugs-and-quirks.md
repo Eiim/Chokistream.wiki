@@ -48,7 +48,7 @@ As of writing, we don't know the full details regarding these issues. Refer to t
 
 - According to Luma, after (successfully) disabling a forced connection "auto-connection may remain broken."
 - This feature may be the cause of some previously-unseen issues in cases where a game switches to WLAN mode.
-- In an edge case where the 3DS disconnects unexpectedly because of a game switching to WLAN mode, Class<ChirunoModClient>.sendDisconnect()'s `out.write(...)` call may yield an odd "Broken pipe" SocketException. An interaction with the Luma3DS "Control Wireless connection" feature may be part of what's causing this.
+- In an edge case where the 3DS disconnects unexpectedly because of a game switching to WLAN mode, `Class<ChirunoModClient>.sendDisconnect()` calls `out.write(...)` which may yield an odd "Broken pipe" SocketException. An interaction with the Luma3DS "Control Wireless connection" feature may be part of what's causing this.
 - [todo]
 
 
